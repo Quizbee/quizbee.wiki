@@ -1,5 +1,5 @@
-## Architecture:
+## Architecture
 
-## Database:
+## Database
 
-## User interface:
+## User interface
