@@ -45,31 +45,3 @@ This section details the technical stack used in the QuizBee project.
 ### Cloud:
 * **Hosting**: Render for deployment
 * **CI/CD**: GitHub Actions for continuous integration and deployment
-
-## Functional Requirements:
-### Feature 1: Deck Creation
-* **Description**: Users can create a new deck, giving it a unique name and optional description. This deck will serve as a container for a set of flashcards on a specific topic.
-* **Size**: S
-* **Rough Designs**: A form with input fields for the deck's name and description. A "Create Deck" button to save the deck.
-* **Acceptance Test**: The user can successfully create a new deck with a name and optional description. After creation, the deck appears in the deck list, ready for flashcards to be added.
-
-
-### Feature 2: Flashcard Creation
-* **Description**: Users can create flashcards with a front and back side, adding a question/prompt on one side and an answer/definition on the other.
-* **Size**: M
-* **Rough Designs**: A form with two fields (front and back). Add, Edit, Delete buttons.
-* **Acceptance Test**: The user can successfully add a flashcard, see it in their deck, and it appears correctly in study mode. The flashcard should save correctly to the database.
-
-
-### Feature 3: Add Flashcards to a Deck
-* **Description**: Users can add existing flashcards or create new ones directly into a specific deck. They can select a deck and either add flashcards from an existing pool or create new cards within the deck itself.
-* **Size**: M
-* **Rough Designs**: A dropdown list, where users can choose the target deck and select or create flashcards. Buttons for "Add Flashcard" or "Create New Flashcard".
-* **Acceptance Test**: The user can select a deck and add flashcards to it. Flashcards appear within the selected deck when viewed.
-
-
-### Feature X: Study Mode
-* **Description**: Users can flip through flashcards in a deck and optionally take a quiz that shows either side of the card first.
-* **Size**: L
-* **Rough Designs**: Deck list, Flashcard viewer, buttons to flip the card, and progress indicator.
-* **Acceptance Test**: The user can flip flashcards and review them. Quiz mode randomly shows cards and allows the user to mark them as "learned" or "need more review."
