@@ -41,6 +41,6 @@ Our **Definition of Done (DoD)** ensures that each feature is fully completed be
 * The app must comply with the General Data Protection Regulation (GDPR) because it serves users from the EU.
 * Users should have control over their data, including the ability to delete their accounts and associated data.
 
-### Interfaces
-**APIs the Application is Connecting To:**
-    * Authentication: OAuth2 for user login/signup.
+### Interfaces:
+APIs the Application is Connecting To:
+* **Authentication**: OAuth2 for user login/signup.
