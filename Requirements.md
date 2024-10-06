@@ -3,7 +3,7 @@
 ## Description
 QuizBee is a web-based flashcard study app designed for students, professionals, or anyone looking to enhance their learning efficiency through flashcards. The app allows users to create, organize, and review flashcards in customizable decks. It supports study modes like quizzes and provides progress tracking to help users measure their knowledge over time.
 
-### Target Audience:
+### Target Audience
 * Students preparing for exams.
 * Professionals studying for certifications.
 * Language learners needing to memorize vocabulary.
@@ -28,20 +28,20 @@ Users need:
 
 ## Technical Requirements
 This section details the technical stack used in the QuizBee project.
-### Frontend:
+### Frontend
 * **Framework**: React.js
 * **Languages**: JavaScript
 * **Styling**: CSS, Tailwind, Material Tailwind
 * **Version**: Latest stable versions of React
-### Backend:
+### Backend
 * **Server**: Node.js with Express.js framework
 * **Languages**: JavaScript
 * **Version**: Node.js 20.x, Express.js latest stable version
 * **API**: RESTful APIs for data exchange between frontend and backend
-### Database:
+### Database
 * **Database**: PostgreSQL (SQL)
 * **Version**: Latest stable version of PostgreSQL
 * **ORM**: Sequelize
-### Cloud:
+### Cloud
 * **Hosting**: Render for deployment
 * **CI/CD**: GitHub Actions for continuous integration and deployment
