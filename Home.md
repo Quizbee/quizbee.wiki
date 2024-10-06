@@ -29,3 +29,18 @@ Our **Definition of Done (DoD)** ensures that each feature is fully completed be
 * **Deployed**: The feature is deployed to the development environment and ready for production.
 * **Documented**: The feature is documented in the Wiki, including usage instructions and technical details.
 * **Meets Acceptance Criteria**: The feature fully satisfies the acceptance criteria specified in the user story.
+
+## Non-Functional Requirements
+### Laws:
+* The app must comply with relevant local and international laws, especially those related to data privacy.
+### Security:
+* All user data (flashcards, decks, and user information) must be securely stored in the database.
+* Use HTTPS for secure data transmission.
+* Implement strong authentication and authorization using OAuth.
+### GDPR:
+* The app must comply with the General Data Protection Regulation (GDPR) because it serves users from the EU.
+* Users should have control over their data, including the ability to delete their accounts and associated data.
+
+### Interfaces
+**APIs the Application is Connecting To:**
+    * Authentication: OAuth2 for user login/signup.
