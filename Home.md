@@ -32,7 +32,7 @@ Our **Definition of Done (DoD)** ensures that each feature is fully completed be
 ### Security
 * All user data (flashcards, decks, and user information) must be securely stored in the database.
 * Use HTTPS for secure data transmission.
-* Implement strong authentication and authorization using OAuth.
+* Implement strong authentication and authorization using JWT.
 ### GDPR
 * The app must comply with the General Data Protection Regulation (GDPR) because it serves users from the EU.
 * Users should have control over their data, including the ability to delete their accounts and associated data.
