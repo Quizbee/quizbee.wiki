@@ -1,5 +1,0 @@
-## Scrum Practices
-
-## Backlog
-
-## Sprints
