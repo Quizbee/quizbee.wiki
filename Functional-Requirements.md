@@ -37,15 +37,7 @@
 * **Link to issue:** [Issue #6: Editing or deleting a deck](https://github.com/hennasavilahti/quizbee/issues/6)
 
 
-### Feature 6: Search for a deck
-* **Description**: Users can search for specific decks by name or description.
-* **Size**: S
-* **Rough Designs**: A search bar at the top of the "View All Decks" page, allowing users to filter decks as they type.
-* **Acceptance Test**: The user can type into the search bar, and the decks list filters in real-time to match the search query.
-* **Link to issue:** [Issue #7: Searching for a deck](https://github.com/hennasavilahti/quizbee/issues/7)
-
-
-### Feature 7: Study Mode
+### Feature 6: Study Mode
 * **Description**: Users can flip through flashcards in a deck and optionally take a quiz that shows either side of the card first.
 * **Size**: L
 * **Rough Designs**: Deck list, Flashcard viewer, buttons to flip the card, and progress indicator.
