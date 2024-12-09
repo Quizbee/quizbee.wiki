@@ -39,4 +39,4 @@ Our **Definition of Done (DoD)** ensures that each feature is fully completed be
 
 ### Interfaces
 APIs the Application is Connecting To:
-* **Authentication**: OAuth2 for user login/signup.
+* **Authentication**: JWT for user login/signup.
