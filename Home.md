@@ -8,10 +8,6 @@ QuizBee is a web-based flashcard app designed to help users create, organize, an
 * **Tommi Riiheläinen** - Full-stack Developer
 * **Henna Sävilahti** - Full-stack Developer, UI/UX Designer
 
-### Practices
-* **Agile Methodology**: We follow Scrum, breaking down the project into iterative sprints to continuously improve the app. We hold weekly stand-ups, sprint reviews, and retrospectives to ensure proper communication. We only hold stand-ups each week due to time constraints with other school projects.
-* **DevOps**: Continuous Integration (CI) and Continuous Deployment (CD) practices are used to automatically test and deploy the app. We aim for seamless updates and a stable environment for both development and production.
-
 ## WoW (Ways of Working)
 We work using Agile Scrum practices, dividing the development cycle into two-week sprints. Here’s an overview of our WoW:
 
